@@ -23,7 +23,7 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	5
+Release:	6
 Summary:    Trinity Desktop Environment - Graphics Applications
 Group:      Productivity/Graphics/Viewers
 URL:		https://www.trinitydesktop.org/
